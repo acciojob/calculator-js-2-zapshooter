@@ -8,8 +8,35 @@
     <title>Calculator</title>
   </head>
   <body>
-    <!-- Write yout code here -->
+    <div class="calculator">
+      <div id="display" class="display">0</div>
+      <div class="buttons">
+        <button id="C" onclick="clearAll()">C</button>
+        <button id="divi" onclick="appendVal('/')">/</button>
+        <button id="*" onclick="appendVal('*')">*</button>
+        <button id="back" onclick="backspace()">←</button>
 
+        <button id="7" onclick="appendVal('7')">7</button>
+        <button id="8" onclick="appendVal('8')">8</button>
+        <button id="9" onclick="appendVal('9')">9</button>
+        <button id="-" onclick="appendVal('-')">-</button>
+
+        <button id="4" onclick="appendVal('4')">4</button>
+        <button id="5" onclick="appendVal('5')">5</button>
+        <button id="6" onclick="appendVal('6')">6</button>
+        <button id="plus" onclick="appendVal('+')">+</button>
+
+        <button id="1" onclick="appendVal('1')">1</button>
+        <button id="2" onclick="appendVal('2')">2</button>
+        <button id="3" onclick="appendVal('3')">3</button>
+        <button id="dot" onclick="appendVal('.')">.</button>
+
+        <button id="op" onclick="appendVal('(')">(</button>
+        <button id="0" onclick="appendVal('0')">0</button>
+        <button id="cl" onclick="appendVal(')')">)</button>
+        <button id="equal" onclick="calculate()">=</button>
+      </div>
+    </div>
     <script src="script.js"></script>
   </body>
 </html>

@@ -1,1 +1,121 @@
 /*  your css code here. If applicable */
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Syne:wght@700;800&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8e6e0;
+  font-family: 'DM Mono', monospace;
+}
+
+.calculator {
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 8px 8px 0px #1a1a1a, 12px 12px 0px #c0bdb5;
+  overflow: hidden;
+  width: 340px;
+}
+
+.display {
+  background: #fff;
+  padding: 24px 20px 18px;
+  text-align: right;
+  font-family: 'DM Mono', monospace;
+  font-size: 2.4rem;
+  font-weight: 500;
+  color: #1a1a1a;
+  border-bottom: 2px solid #1a1a1a;
+  min-height: 90px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  word-break: break-all;
+  letter-spacing: -0.02em;
+  overflow: hidden;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+button {
+  background: #fff;
+  border: none;
+  border-right: 1.5px solid #d0cec8;
+  border-bottom: 1.5px solid #d0cec8;
+  padding: 0;
+  height: 80px;
+  font-family: 'DM Mono', monospace;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: background 0.08s ease, transform 0.06s ease;
+  position: relative;
+  outline: none;
+}
+
+button:nth-child(4n) {
+  border-right: none;
+}
+
+button:nth-last-child(-n+4) {
+  border-bottom: none;
+}
+
+button:hover {
+  background: #f0ede8;
+}
+
+button:active {
+  background: #e0ddd8;
+  transform: scale(0.96);
+}
+
+/* Operator buttons - top row */
+button#C {
+  color: #c0392b;
+  font-weight: 500;
+}
+
+button#back {
+  color: #555;
+  font-size: 1.4rem;
+}
+
+button#divi,
+button#\* {
+  color: #2c3e80;
+}
+
+button#plus,
+button#- {
+  color: #2c3e80;
+}
+
+/* Equals button */
+button#equal {
+  background: #5b5bd6;
+  color: #fff;
+  font-size: 1.6rem;
+  border-right: none;
+  border-bottom: none;
+}
+
+button#equal:hover {
+  background: #4a4ac8;
+}
+
+button#equal:active {
+  background: #3939b8;
+  transform: scale(0.96);
+}
